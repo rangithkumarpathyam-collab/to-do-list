@@ -1,1 +1,43 @@
 print("hello ranjith")
+
+def todolist():
+    print("view_today_tasks")
+    print("add_new_task")
+    print("add_another_task")
+    print("remove_a_task")
+
+def view_today_tasks():
+    print("today tasks are :listening tutorials on python")
+    print('build basic projects on python')
+    print('implementing listening topics')
+
+def add_new_task():
+    print("new task added")
+
+
+def add_another_task():
+    print("another task added")
+def remove_a_task():
+    print("removed task")
+from pynput import keyboard
+
+
+try:
+    input("press enter to get todolist for you")
+    print('here is todolist')
+
+    todolist()
+    input("press something to view today tasks")
+    view_today_tasks()
+    input("press something to add a new task")
+    add_new_task()
+    input("press something to add another task")
+    add_another_task()
+    input("press something to remove a task")
+    remove_a_task()
+except Exception as e:
+    print('you have entered a wrong input')
+
+finally:
+    print("bye visit again")
+
